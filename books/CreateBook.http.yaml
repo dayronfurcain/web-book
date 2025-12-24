@@ -1,0 +1,9 @@
+method: post
+url: http://127.0.0.1:8080
+requestBody:
+  type: application/json
+  data: |-
+    {
+        "title": "Title 3",
+        "author": "Author 3"
+    }
